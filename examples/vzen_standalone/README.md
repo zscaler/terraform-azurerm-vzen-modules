@@ -83,7 +83,7 @@ From vzen_standalone directory execute:
 | <a name="input_vzen_image_publisher"></a> [vzen\_image\_publisher](#input\_vzen\_image\_publisher) | Azure Marketplace VZEN Image Publisher | `string` | `"zscaler1579058425289"` | no |
 | <a name="input_vzen_image_sku"></a> [vzen\_image\_sku](#input\_vzen\_image\_sku) | Azure Marketplace VZEN Image SKU | `string` | `preview-zscaler-zia-vse"` | no |
 | <a name="input_vzen_image_version"></a> [vzen\_image\_version](#input\_vzen\_image\_version) | Azure Marketplace VZEN Image Version | `string` | `"latest"` | no |
-| <a name="input_vzen_vm_size"></a> [vzen\_vm\_size](#input\_vzen\_vzen\_size) | VZEN VM Size (If you want 64GB RAM size variants please use "Standard_E8-4as_v4" or "Standard_E8-4ads_v5") | `string` | `Standard_A4m_v2` | yes |
+| <a name="input_vzen_vm_size"></a> [vzen\_vm\_size](#input\_vzen\_vm\_size) | VZEN VM Size (allowed: "Standard_E8-4as_v4" or "Standard_E8-4ads_v5") | `string` | `Standard_E8-4ads_v5` | yes |
 | <a name="input_vzen_source_image_id"></a> [vzen\_source\_image\_id](#input\_vzen\_source\_image\_id) | Custom VZEN Source Image ID. Set this value to the path of a local subscription Microsoft.Compute image to override the VZEN deployment instead of using the marketplace publisher | `string` | `null` | no |
 | <a name="input_env_subscription_id"></a> [env\_subscription\_id](#input\_env\_subscription\_id) | Azure Subscription ID where resources are to be deployed in | `string` | n/a | yes |
 | <a name="input_environment"></a> [environment](#input\_environment) | Customer defined environment tag. ie: Dev, QA, Prod, etc. | `string` | `"Development"` | no |

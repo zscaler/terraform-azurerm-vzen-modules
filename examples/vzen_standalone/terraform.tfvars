@@ -77,11 +77,10 @@
 # vzen_source_image_id                     = "/subscriptions/abc12345-6789-0123-a456-bc1234567de8/resourceGroups/<resource_group>/providers/Microsoft.Compute/images/<vzen-image>"
 
 ######################################################################################################################
-# Please select the VM size, By default VM size will be "Standard_A4m_v2"(32GB RAM).                                 #
-# If you want 64GB RAM size variants please uncomment "Standard_E8-4as_v4" or "Standard_E8-4ads_v5"                  #
+# Please select the VM size. By default the VM size will be "Standard_E8-4ads_v5".                                   #
+# To use the alternative size, uncomment "Standard_E8-4as_v4".                                                       #
 ######################################################################################################################
 
-# vzen_vm_size                             = "Standard_A4m_v2"
 # vzen_vm_size                             = "Standard_E8-4as_v4"
 # vzen_vm_size                             = "Standard_E8-4ads_v5"
 

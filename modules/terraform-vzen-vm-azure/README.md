@@ -59,7 +59,7 @@ No modules.
 | <a name="input_vzen_image_sku"></a> [vzen\_image\_sku](#input\_vzen\_image\_sku) | Azure Marketplace VZEN Image SKU | `string` | `preview-zscaler-zia-vse"` | no |
 | <a name="input_vzen_image_version"></a> [vzen\_image\_version](#input\_vzen\_image\_version) | Azure Marketplace VZEN Image Version | `string` | `"latest"` | no |
 | <a name="input_vzen_source_image_id"></a> [vzen\_source\_image\_id](#input\_vzen\_source\_image\_id) | Custom Virtual Service Edge Source Image ID. Set this value to the path of a local subscription Microsoft.Compute image to override the Virtual Service Edge deployment instead of using the marketplace publisher | `string` | `null` | no |
-| <a name="input_vzen_vm_size"></a> [vzen\_vm\_size](#input\_vzen\_vzen\_size) | VZEN VM Size (If you want 64GB RAM size variants please use "Standard_E8-4as_v4" or "Standard_E8-4ads_v5") | `string` | `Standard_A4m_v2` | no |
+| <a name="input_vzen_vm_size"></a> [vzen\_vm\_size](#input\_vzen\_vm\_size) | VZEN VM Size (allowed: "Standard_E8-4as_v4" or "Standard_E8-4ads_v5") | `string` | `Standard_E8-4ads_v5` | no |
 | <a name="input_global_tags"></a> [global\_tags](#input\_global\_tags) | Populate any custom user defined tags from a map | `map(string)` | `{}` | no |
 | <a name="input_resource_location"></a> [resource_location](#input\r_resource_\_location) | Virtual Service Edge Azure Region | `string` | n/a | yes |
 | <a name="input_mgmt_nsg_id"></a> [mgmt\_nsg\_id](#input\_mgmt\_nsg\_id) | Virtual Service Edge management interface nsg id | `list(string)` | n/a | yes |
