@@ -119,15 +119,14 @@ variable "vzen_source_image_id" {
 variable "vzen_vm_size" {
   type        = string
   description = "Azure VM Size for VZEN VM"
-  default     = "Standard_A4m_v2"
+  default     = "Standard_E8-4ads_v5"
 
   validation {
     condition = (
-      var.vzen_vm_size == "Standard_A4m_v2" ||
       var.vzen_vm_size == "Standard_E8-4ads_v5" ||
       var.vzen_vm_size == "Standard_E8-4as_v4"
     )
-    error_message = "VZEN VM size must be one of the following: Standard_A4m_v2, Standard_E8-4ads_v5, Standard_E8-4as_v4\nUse Standard_A4m_v2 for 32GB RAM.\n USE Standard_E8-4ads_v5 or Standard_E8-4as_v4 for 64GB RAM.\n"
+    error_message = "VZEN VM size must be one of the following: Standard_E8-4ads_v5, Standard_E8-4as_v4\n"
   }
 }
 
